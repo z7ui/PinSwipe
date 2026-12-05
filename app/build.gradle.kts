@@ -23,8 +23,8 @@ android {
         applicationId = "com.z7ui.pinswipe"
         minSdk = 27
         targetSdk = 35
-        versionCode = 8
-        versionName = "1.4.1"
+        versionCode = 9
+        versionName = "1.4.2"
     }
 
     signingConfigs {
